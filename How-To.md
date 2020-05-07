@@ -63,7 +63,7 @@ To use a particular locale:
 </div>
 ```
 
-Currently the default locale is "eb-gb". This might be made configurable some day.
+Currently the default locale is "en-gb". This might be made configurable some day.
 
 You can link two input fields:
 
